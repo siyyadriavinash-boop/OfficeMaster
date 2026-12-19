@@ -1,0 +1,112 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#f8f9fc" />
+    <meta name="description" content="Learn Microsoft Word, Excel, and PowerPoint step by step with OfficeMaster." />
+    <title>OfficeMaster — Learn Office from zero to hero</title>
+    <link rel="icon" href="data:," />
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <div id="app">
+      <header class="site-header">
+        <a class="brand" href="#" data-nav="home" aria-label="OfficeMaster home">
+          <span class="brand-mark"><span></span><span></span><span></span></span>
+          <span>office<span class="brand-accent">master</span></span>
+        </a>
+        <nav class="main-nav" aria-label="Main navigation">
+          <button class="nav-link active" data-nav="home">Home</button>
+          <button class="nav-link" data-nav="courses">Courses</button>
+          <button class="nav-link" data-nav="about">About us</button>
+          <button class="nav-link" data-nav="contact">Contact</button>
+        </nav>
+        <div class="header-actions">
+          <button class="icon-button theme-toggle" aria-label="Toggle dark mode" title="Toggle dark mode">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20.2 15.4A8.3 8.3 0 0 1 8.6 3.8 8.4 8.4 0 1 0 20.2 15.4Z"/></svg>
+          </button>
+          <button class="my-learning" data-nav="learning"><span class="avatar-dot">✦</span><span>My learning</span></button>
+          <button class="mobile-menu" aria-label="Open menu"><span></span><span></span></button>
+        </div>
+      </header>
+
+      <main id="main-content">
+        <section class="hero page-section" id="home-view">
+          <div class="hero-copy">
+            <div class="eyebrow"><span class="eyebrow-star">✦</span> YOUR OFFICE SKILLS, UNLOCKED</div>
+            <h1>From “where do I start?” to <span>“I’ve got this.”</span></h1>
+            <p class="hero-description">Learn Word, Excel, and PowerPoint one small win at a time. Clear lessons, real-life projects, and zero tech jargon.</p>
+            <div class="search-wrap"><label class="global-search"><span aria-hidden="true">⌕</span><input id="global-search" type="search" placeholder="Find a lesson, like “page numbers”" autocomplete="off" /><kbd>↵</kbd></label>
+            <div id="global-search-results" class="global-search-results" hidden></div></div>
+            <div class="hero-actions">
+              <button class="button button-primary" data-nav="courses">Explore courses <span aria-hidden="true">→</span></button>
+              <div class="learner-note"><div class="avatar-stack"><i>J</i><i>A</i><i>M</i></div><span><strong>Made for beginners</strong><small>Learn at your own pace</small></span></div>
+            </div>
+            <div class="hero-trust"><span>✓</span> No experience needed <b>·</b> Bite-sized lessons <b>·</b> Learn by doing</div>
+          </div>
+          <div class="hero-art" aria-label="Illustration of OfficeMaster learning cards">
+            <div class="art-glow"></div>
+            <div class="float-card float-card-top"><span class="mini-check">✓</span><span><b>Nice work!</b><small>Lesson completed</small></span><span class="spark">✦</span></div>
+            <div class="learning-board">
+              <div class="board-top"><span class="board-dots">● ● ●</span><span>your learning space</span><span class="board-menu">•••</span></div>
+              <div class="board-title">Your next big skill</div>
+              <div class="board-subtitle">A little practice goes a long way.</div>
+              <div class="mini-course mini-word"><span class="mini-app-icon word-icon">W</span><span><b>Make a great document</b><small>Microsoft Word · 8 min</small></span><span class="mini-arrow">↗</span></div>
+              <div class="mini-course mini-excel"><span class="mini-app-icon excel-icon">X</span><span><b>Make numbers make sense</b><small>Microsoft Excel · 12 min</small></span><span class="mini-arrow">↗</span></div>
+              <div class="board-progress"><span>YOUR WEEKLY GOAL</span><b>2 of 3 days <i>↗</i></b><div class="progress-track"><span></span></div></div>
+            </div>
+            <div class="float-card float-card-bottom"><span class="streak-icon">☀</span><span><b>You're on a roll</b><small>Keep your streak going</small></span></div>
+            <span class="hero-spark hero-spark-one">✳</span><span class="hero-spark hero-spark-two">✦</span>
+          </div>
+          <div class="hero-scroll"><span></span> SCROLL TO EXPLORE</div>
+        </section>
+
+        <section class="stats-strip">
+          <div><strong>3</strong><span>Office apps, one place</span></div>
+          <div><strong>100%</strong><span>Learn at your own pace</span></div>
+          <div><strong>∞</strong><span>Practice as often as you like</span></div>
+        </section>
+
+        <section class="courses-section page-section" id="courses-view">
+          <div class="section-heading">
+            <div><div class="eyebrow">PICK YOUR FIRST WIN</div><h2>Big skills start <span>right here.</span></h2><p>Choose an app and we'll take it from there. No pressure, just progress.</p></div>
+            <button class="text-button" data-nav="learning">See your progress <span>→</span></button>
+          </div>
+          <div class="course-grid" id="course-grid"></div>
+          <div class="course-note"><span class="note-icon">✳</span><div><strong>New to computers? You're in the right place.</strong><p>We explain every step in plain English. You can learn without having Microsoft Office installed, then practise when you're ready.</p></div></div>
+        </section>
+
+        <section class="how-section page-section" id="about-view">
+          <div class="eyebrow">NO GUESSWORK. JUST GOOD TEACHING.</div>
+          <h2>Learn a little. <span>Do a lot.</span></h2>
+          <p class="how-intro">OfficeMaster turns intimidating software into everyday skills you can actually use.</p>
+          <div class="how-grid">
+            <article><span class="how-number">01</span><div class="how-icon lavender">◎</div><h3>Start with the basics</h3><p>Short, friendly lessons explain what a feature does, where to find it, and why it matters.</p></article>
+            <article><span class="how-number">02</span><div class="how-icon peach">✎</div><h3>Follow along and try it</h3><p>Step-by-step examples help you practise real tasks, from a tidy document to a useful budget.</p></article>
+            <article><span class="how-number">03</span><div class="how-icon mint">↗</div><h3>Keep your progress</h3><p>Mark lessons complete, save favourites, and pick up right where you left off.</p></article>
+          </div>
+        </section>
+
+        <section class="faq-section page-section">
+          <div><div class="eyebrow">GOOD QUESTIONS</div><h2>A few things<br /><span>you might wonder.</span></h2><p>Still curious? We keep things simple here, too.</p></div>
+          <div class="faq-list">
+            <details><summary>Do I need Microsoft Office to take these lessons?<span>+</span></summary><p>No. You can read and follow the lessons without installing Office. To practise the steps yourself, you will need Word, Excel, or PowerPoint. Some features vary between desktop, web, and mobile versions.</p></details>
+            <details><summary>Is OfficeMaster made for complete beginners?<span>+</span></summary><p>Absolutely. We use simple language and explain each step. You can start with the first lesson in any course and move at your own pace.</p></details>
+            <details><summary>Will my learning progress be saved?<span>+</span></summary><p>Your progress, bookmarks, and quiz results are saved in this browser on this device. Use the same browser to continue where you left off.</p></details>
+            <details><summary>Does this website include Microsoft Office?<span>+</span></summary><p>No. OfficeMaster teaches Microsoft Office; it does not replace or include the Microsoft Office applications.</p></details>
+          </div>
+        </section>
+
+        <section class="contact-section page-section" id="contact-view">
+          <div class="contact-card"><div><div class="eyebrow">WE'RE ROOTING FOR YOU</div><h2>Every expert<br />started <span>somewhere.</span></h2><p>Take the first step today. Your future self will thank you.</p></div><button class="button button-primary" data-nav="courses">Find your first lesson <span>→</span></button><span class="contact-decoration">✳</span></div>
+        </section>
+      </main>
+
+      <footer class="site-footer"><a class="brand" href="#" data-nav="home"><span class="brand-mark"><span></span><span></span><span></span></span><span>office<span class="brand-accent">master</span></span></a><p>Make everyday office work feel easy.</p><span>© 2026 OfficeMaster · Learning for everyone</span></footer>
+    </div>
+    <div id="overlay-root"></div>
+    <div id="toast" role="status" aria-live="polite"></div>
+    <script src="./app.js"></script>
+  </body>
+</html>
